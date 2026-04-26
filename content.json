@@ -1,0 +1,32 @@
+{
+  "name": "Beast Butcher and Block",
+  "tagline": "St. Louis's finest meats, expertly cut and served with pride",
+  "about": "Welcome to Beast Butcher and Block, your friendly neighborhood butcher shop right here in St. Louis. We're passionate about bringing you the highest quality cuts of meat, sourced with care and prepared with skill. Whether you're planning a backyard barbecue or a weeknight dinner, we've got the perfect selection to make your meals unforgettable. Come on down and taste the difference dedication makes!",
+  "services": [
+    {
+      "name": "Custom Meat Cutting",
+      "description": "We offer custom cuts for steaks, roasts, and more, tailored to your specific preferences and cooking needs."
+    },
+    {
+      "name": "Local Sausage Making",
+      "description": "Our house-made sausages are crafted with fresh, quality ingredients and a variety of delicious, unique flavor profiles."
+    },
+    {
+      "name": "Specialty Deli Meats",
+      "description": "Explore our selection of premium deli meats, perfect for sandwiches, charcuterie boards, or any occasion."
+    }
+  ],
+  "phone": "",
+  "address": "",
+  "city": "St. Louis",
+  "state": "MO",
+  "zip": "",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#633cf8",
+    "accent": "#af6cb8"
+  },
+  "recommended_domain": "beastbutcherblock.us",
+  "template": "bold"
+}
